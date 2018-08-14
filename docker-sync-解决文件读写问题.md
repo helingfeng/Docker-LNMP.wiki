@@ -1,5 +1,10 @@
 ## 文件读写效率测试
 
+```
+time dd if=/dev/zero of=test.dat bs=1024 count=100000
+time dd of=/dev/null if=test.dat bs=1024 count=100000
+```
+
 #### stable 版本
 
 - 读：350m/s
